@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — ColorJoy Kids</title>
+  <meta name="description" content="ColorJoy Kids Privacy Policy — we collect no personal data. No accounts, no analytics, no ads. Built for Apple's Kids Category and Google Play's Families Policy.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#4AA8FF">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://colorjoykids.app/privacy.html">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --p:     #A86BFF;
+      --p-lt:  #F3EEFF;
+      --p-dk:  #8A52D6;
+      --bg:    #FFF7ED;
+      --surf:  #ffffff;
+      --txt:   #2B2D42;
+      --txt2:  #64748B;
+      --bdr:   rgba(43,45,66,.10);
+      --fh:    'Fredoka', system-ui, sans-serif;
+      --fb:    'Nunito', system-ui, sans-serif;
+      --nav-h: 64px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--fb); background: var(--bg); color: var(--txt); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { text-decoration: none; color: var(--p); }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    .nav {
+      position: sticky; top: 0; z-index: 100; height: var(--nav-h);
+      background: rgba(255,247,237,.92); backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(168,107,255,.14);
+    }
+    .nav-in { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { font-family: var(--fh); font-size: 22px; font-weight: 700; color: var(--p); display: flex; align-items: center; gap: 8px; text-decoration: none; }
+    .nav-logo img { width: 28px; height: 28px; border-radius: 9px; }
+    .nav-back { font-size: 14px; font-weight: 700; color: var(--txt2); display: flex; align-items: center; gap: 6px; }
+    .nav-back:hover { color: var(--p); text-decoration: none; }
+    .nav-back svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; }
+
+    /* Hero band */
+    .legal-hero {
+      background: linear-gradient(135deg, var(--p-lt) 0%, var(--bg) 60%);
+      padding: 56px 0 48px;
+      border-bottom: 1px solid var(--bdr);
+    }
+    .legal-tag {
+      display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .1em;
+      text-transform: uppercase; color: var(--p); margin-bottom: 10px;
+    }
+    .legal-title {
+      font-family: var(--fh); font-size: clamp(32px, 5vw, 48px); font-weight: 700;
+      line-height: 1.1; letter-spacing: -.02em; color: var(--txt); margin-bottom: 12px;
+    }
+    .legal-meta { font-size: 14px; color: var(--txt2); font-weight: 600; }
+    .legal-meta strong { color: var(--p); font-weight: 700; }
+
+    /* Content */
+    .legal-layout { display: grid; grid-template-columns: 240px 1fr; gap: 56px; padding: 56px 0 96px; align-items: start; }
+
+    /* Sidebar TOC */
+    .toc { position: sticky; top: calc(var(--nav-h) + 24px); }
+    .toc-title { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--txt2); margin-bottom: 14px; }
+    .toc ul { list-style: none; display: flex; flex-direction: column; gap: 2px; }
+    .toc a {
+      display: block; font-size: 13px; font-weight: 600; color: var(--txt2);
+      padding: 6px 10px; border-radius: 8px;
+      transition: background .15s, color .15s; text-decoration: none;
+    }
+    .toc a:hover { background: var(--p-lt); color: var(--p); }
+
+    /* Article */
+    .legal-body { min-width: 0; }
+    .privacy-first {
+      background: var(--p-lt); border-radius: 18px; padding: 24px 28px;
+      margin-bottom: 48px; border-left: 4px solid var(--p);
+    }
+    .privacy-first h2 { font-family: var(--fh); font-size: 18px; font-weight: 700; color: var(--p-dk); margin-bottom: 10px; }
+    .privacy-first p { font-size: 15px; color: var(--txt2); line-height: 1.7; }
+
+    .legal-section { margin-bottom: 52px; }
+    .legal-section h2 {
+      font-family: var(--fh); font-size: 22px; font-weight: 700;
+      color: var(--txt); margin-bottom: 16px; letter-spacing: -.01em;
+      padding-bottom: 10px; border-bottom: 1px solid var(--bdr);
+    }
+    .legal-section h3 {
+      font-family: var(--fh); font-size: 16px; font-weight: 600;
+      color: var(--txt); margin: 24px 0 10px;
+    }
+    .legal-section p { font-size: 15px; color: var(--txt2); line-height: 1.75; margin-bottom: 14px; }
+    .legal-section p:last-child { margin-bottom: 0; }
+    .legal-section ul, .legal-section ol { padding-left: 20px; margin-bottom: 14px; }
+    .legal-section li { font-size: 15px; color: var(--txt2); line-height: 1.75; margin-bottom: 6px; }
+
+    /* Data table */
+    .data-table { width: 100%; border-collapse: collapse; margin: 16px 0 20px; font-size: 14px; border-radius: 14px; overflow: hidden; }
+    .data-table th { background: var(--p); color: #fff; padding: 10px 14px; text-align: left; font-weight: 700; font-size: 13px; }
+    .data-table td { padding: 10px 14px; border-bottom: 1px solid var(--bdr); color: var(--txt2); vertical-align: top; line-height: 1.55; }
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tr:nth-child(even) td { background: rgba(168,107,255,.04); }
+
+    /* Steps */
+    .steps-list { list-style: none; padding: 0; counter-reset: step; display: flex; flex-direction: column; gap: 12px; margin-bottom: 14px; }
+    .steps-list li {
+      counter-increment: step; display: flex; gap: 14px;
+      font-size: 15px; color: var(--txt2); line-height: 1.65;
+    }
+    .steps-list li::before {
+      content: counter(step); flex-shrink: 0;
+      width: 26px; height: 26px; border-radius: 50%;
+      background: var(--p-lt); color: var(--p-dk);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px; font-weight: 700; margin-top: 1px;
+    }
+
+    /* Contact callout */
+    .contact-box {
+      background: var(--surf); border: 1px solid var(--bdr); border-radius: 18px;
+      padding: 24px 28px; margin-top: 20px;
+    }
+    .contact-box p { font-size: 15px; color: var(--txt2); line-height: 1.7; margin-bottom: 10px; }
+    .contact-box p:last-child { margin-bottom: 0; }
+    .contact-email {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--p-lt); color: var(--p-dk); font-weight: 700; font-size: 15px;
+      padding: 10px 16px; border-radius: 999px; text-decoration: none;
+    }
+    .contact-email:hover { text-decoration: none; background: var(--p); color: #fff; }
+    .contact-email svg { width: 16px; height: 16px; fill: currentColor; }
+
+    /* Footer */
+    .foot { background: #1B1730; padding: 40px 0 28px; }
+    .foot-in { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }
+    .foot-logo { font-family: var(--fh); font-size: 20px; font-weight: 700; color: #fff; display: flex; align-items: center; gap: 8px; text-decoration: none; }
+    .foot-logo img { width: 24px; height: 24px; border-radius: 7px; }
+    .foot-links { display: flex; gap: 20px; list-style: none; }
+    .foot-links a { font-size: 13px; color: rgba(255,255,255,.5); transition: color .2s; }
+    .foot-links a:hover { color: var(--bubblegum, #FF8AC7); text-decoration: none; }
+    .foot-div { height: 1px; background: rgba(255,255,255,.1); margin-bottom: 20px; }
+    .foot-copy { font-size: 13px; color: rgba(255,255,255,.4); text-align: center; }
+
+    @media (max-width: 840px) {
+      .legal-layout { grid-template-columns: 1fr; gap: 32px; }
+      .toc { position: static; display: none; }
+    }
+    @media (max-width: 560px) {
+      .foot-in { flex-direction: column; align-items: flex-start; }
+      .data-table { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="nav-in">
+      <a href="index.html" class="nav-logo">
+        <img src="icon.png" alt="">
+        ColorJoy Kids
+      </a>
+      <a href="index.html" class="nav-back">
+        <svg viewBox="0 0 16 16"><polyline points="10,3 5,8 10,13"/></svg>
+        Back to home
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="legal-hero">
+  <div class="wrap">
+    <span class="legal-tag">Legal</span>
+    <h1 class="legal-title">Privacy Policy</h1>
+    <p class="legal-meta">Effective as of <strong>December 3, 2025</strong></p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="legal-layout">
+
+    <!-- Sidebar TOC -->
+    <aside class="toc">
+      <div class="toc-title">Contents</div>
+      <ul>
+        <li><a href="#privacy-first">Built for Kids, Built for Privacy</a></li>
+        <li><a href="#section-1">1. Information Collection</a></li>
+        <li><a href="#section-2">2. Third-Party Services</a></li>
+        <li><a href="#section-3">3. Data Retention &amp; Deletion</a></li>
+        <li><a href="#section-4">4. Requesting Data Deletion</a></li>
+        <li><a href="#section-5">5. Managing Your Subscription</a></li>
+        <li><a href="#section-6">6. Regulatory Compliance</a></li>
+        <li><a href="#section-7">7. Children's Privacy (COPPA)</a></li>
+        <li><a href="#section-8">8. Security</a></li>
+        <li><a href="#section-9">9. Changes to This Policy</a></li>
+        <li><a href="#section-10">10. Your Consent</a></li>
+        <li><a href="#section-11">11. Contact Us</a></li>
+      </ul>
+    </aside>
+
+    <!-- Body -->
+    <article class="legal-body">
+
+      <p style="font-size:15px;color:var(--txt2);line-height:1.75;margin-bottom:32px;">
+        This privacy policy applies to the ColorJoy Kids app (hereby referred to as "Application") for mobile devices that was created by Deep Saha (hereby referred to as "Service Provider") as a freemium service. ColorJoy Kids is designed to meet the requirements of Apple's Kids Category and Google Play's Families Policy. This service is intended for use "AS IS".
+      </p>
+
+      <!-- Privacy-First callout -->
+      <div class="privacy-first" id="privacy-first">
+        <h2>Built for Kids, Built for Privacy</h2>
+        <p>ColorJoy Kids collects no personal data. There are no accounts, no sign-in, and no analytics or advertising SDKs anywhere in the app. Every coloring page and drawing your child creates is stored only on their device — we can't see it, because we never touch it.</p>
+      </div>
+
+      <!-- Section 1 -->
+      <div class="legal-section" id="section-1">
+        <h2>1. Information Collection and Use</h2>
+        <p>The Application collects no personal information from you or your child. Because ColorJoy Kids uses an on-device architecture with no accounts, essentially everything created in the app stays on the device it was created on.</p>
+
+        <h3>Data Stored On Your Device Only (Never Collected by the Service Provider)</h3>
+        <ul>
+          <li>Finished coloring pages and Free Draw creations (saved to the in-app Gallery)</li>
+          <li>In-progress drawing state, including undo/redo history</li>
+          <li>App preferences (such as whether sound is turned on)</li>
+          <li>Cached subscription entitlement status, used only to unlock Pro content you've already purchased</li>
+        </ul>
+        <p>None of this data is ever transmitted, collected, or accessible by the Service Provider or any third party.</p>
+
+        <h3>Limited Data Collected by Third-Party Services</h3>
+        <table class="data-table">
+          <thead>
+            <tr><th>SDK / Service</th><th>Data Collected</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>RevenueCat</strong></td>
+              <td>Purchase history and subscription status, tied to an anonymous device/app identifier. No sign-in is required and no personally identifiable information is shared.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>ColorJoy Kids does not use any analytics or advertising SDKs — not PostHog, not Facebook, not Google Ads, not any other tracking service. RevenueCat is the only network SDK in the app, and it runs anonymously.</p>
+
+        <h3>Data the Application Does NOT Collect</h3>
+        <ul>
+          <li>Your child's name, email address, birthdate, or any account information</li>
+          <li>Precise location data</li>
+          <li>Your device's IP address for tracking purposes</li>
+          <li>Audio from the microphone — the app never requests microphone access</li>
+          <li>Any photos from your camera roll — the app cannot read your Photos library</li>
+        </ul>
+        <p>No geolocation services are used, and the Application does not build a profile of you or your child in any way.</p>
+
+        <h3>Photos Library Access</h3>
+        <p>When a parent or child taps "Save to Photos" on a finished piece of art, ColorJoy Kids requests write-only permission to add that single image to the device's Photos library. The app cannot read, browse, or access any existing photos — this permission only ever allows adding new images that your child created in the app.</p>
+
+        <h3>The Parental Gate</h3>
+        <p>Settings, purchases, and legal pages (including this one, inside the app) are protected by a simple "Ask a Grown-Up" math question, so children cannot make purchases, change settings, or leave the coloring experience without a parent or guardian present.</p>
+
+        <h3>No Accounts, No Sign-In</h3>
+        <p>ColorJoy Kids does not require or offer account creation of any kind. There is nothing to sign up for and no profile is ever created for you or your child.</p>
+      </div>
+
+      <!-- Section 2 -->
+      <div class="legal-section" id="section-2">
+        <h2>2. Third-Party Services</h2>
+        <p>The Application uses exactly one third-party service. No personal data about you or your child is shared with anyone.</p>
+        <ul>
+          <li><strong>RevenueCat</strong> — Subscription and payment processing for ColorJoy Kids Pro (purchase history, anonymous subscription status).</li>
+        </ul>
+        <p>The Service Provider may disclose limited, non-personal information:</p>
+        <ul>
+          <li>As required by law, such as to comply with a subpoena or similar legal process</li>
+          <li>When they believe in good faith that disclosure is necessary to protect their rights, your safety, or the safety of others, investigate fraud, or respond to a government request</li>
+          <li>With trusted service providers who work on their behalf, do not have independent use of the disclosed information, and have agreed to adhere to this privacy policy</li>
+        </ul>
+      </div>
+
+      <!-- Section 3 -->
+      <div class="legal-section" id="section-3">
+        <h2>3. Data Retention and Deletion</h2>
+        <p>On-device artwork and app data remain entirely on your device. You can delete any saved artwork at any time from the Gallery. When you uninstall the app, all local data is permanently removed from your device.</p>
+        <p>There is no cloud backup and no server-side storage of any kind — nothing about your child's art or activity exists anywhere but the device itself.</p>
+        <p>Purchase records processed by RevenueCat are retained according to their own retention policy. Because no other personal data is collected, there is nothing further for us to retain or delete on our end.</p>
+      </div>
+
+      <!-- Section 4 -->
+      <div class="legal-section" id="section-4">
+        <h2>4. How to Request Data Deletion</h2>
+        <p>You have the right to request deletion of your data at any time. You can do this in the following ways:</p>
+
+        <h3>Option 1: Delete Artwork In-App</h3>
+        <ol class="steps-list">
+          <li>Open the ColorJoy Kids application on your phone</li>
+          <li>Go to <strong>My Art Gallery</strong></li>
+          <li>Tap the piece you'd like to remove</li>
+          <li>Tap <strong>Delete</strong> and confirm to permanently remove it from your device</li>
+        </ol>
+
+        <h3>Option 2: Uninstall the App</h3>
+        <p>Uninstalling ColorJoy Kids immediately and permanently removes every piece of saved artwork and all app data from your device — there is nothing left behind on any server.</p>
+
+        <h3>Option 3: Request via Email</h3>
+        <p>For subscription-related requests, you may contact us at <a href="mailto:sahadeep125@gmail.com">sahadeep125@gmail.com</a>. We will respond within a reasonable timeframe (typically within 30 days).</p>
+      </div>
+
+      <!-- Section 5 -->
+      <div class="legal-section" id="section-5">
+        <h2>5. Managing Your Subscription</h2>
+        <p>ColorJoy Kids Pro is an auto-renewing subscription managed entirely through your Apple App Store or Google Play account — we never handle your payment details directly. You can:</p>
+        <ul>
+          <li>Cancel your subscription anytime in your App Store or Play Store account settings</li>
+          <li>Uninstall the Application using the standard uninstall process on your device — this immediately removes all local data</li>
+        </ul>
+      </div>
+
+      <!-- Section 6 -->
+      <div class="legal-section" id="section-6">
+        <h2>6. Regulatory Compliance</h2>
+        <p>Because ColorJoy Kids collects no personal data and requires no account, most data-access and data-deletion rights under privacy regulations are automatically satisfied — there is simply nothing on our servers to hand over or delete. The Service Provider is nonetheless committed to complying with applicable data protection laws:</p>
+        <ul>
+          <li><strong>GDPR (EU/EEA):</strong> Users in the European Union have the right to access, rectify, erase, restrict processing, data portability, and object to processing. Because no personal data is collected, these requests will typically confirm there is nothing held about you.</li>
+          <li><strong>CCPA (California):</strong> California residents have the right to know what data we collect (none), request deletion, opt-out of sale (we do not sell personal information — we have none to sell), and non-discrimination for exercising these rights.</li>
+          <li><strong>COPPA:</strong> ColorJoy Kids is designed for children and does not knowingly collect personal information from anyone, of any age. See Section 7 below.</li>
+        </ul>
+        <p>To exercise your rights under these regulations, contact us at <a href="mailto:sahadeep125@gmail.com">sahadeep125@gmail.com</a>.</p>
+      </div>
+
+      <!-- Section 7 -->
+      <div class="legal-section" id="section-7">
+        <h2>7. Children's Privacy (COPPA)</h2>
+        <p>ColorJoy Kids is built for children ages 3–9 and is designed to align with Apple's Kids Category, Google Play's Families Policy, and the Children's Online Privacy Protection Act (COPPA).</p>
+        <ul>
+          <li>No name, email address, birthdate, photo, or any other personal information is ever requested from a child</li>
+          <li>There are no accounts and no sign-in of any kind</li>
+          <li>Settings, purchases, and any exit from the coloring experience are protected by a parental math-gate</li>
+          <li>There is no behavioral advertising, no ad SDKs, and no social features or in-app browser</li>
+          <li>The only network SDK, RevenueCat, processes subscription purchases anonymously and does not collect information that identifies a specific child</li>
+        </ul>
+        <p>If you are a parent or guardian and have any questions or concerns about your child's use of ColorJoy Kids, please contact the Service Provider at <a href="mailto:sahadeep125@gmail.com">sahadeep125@gmail.com</a>.</p>
+      </div>
+
+      <!-- Section 8 -->
+      <div class="legal-section" id="section-8">
+        <h2>8. Security</h2>
+        <p>The Service Provider is concerned about safeguarding the confidentiality of your information. Your on-device artwork and app data benefit from your device's built-in security features. Because there is no server-side storage, there is no central database of user data to be exposed. The Service Provider provides physical, electronic, and procedural safeguards to protect any information that is processed and maintained.</p>
+
+        <h3>Not a Substitute for Supervision</h3>
+        <p>ColorJoy Kids is a creative activity app, not a childcare substitute. Please supervise young children's device use, and use the parental gate and your device's own screen-time tools as appropriate for your family.</p>
+      </div>
+
+      <!-- Section 9 -->
+      <div class="legal-section" id="section-9">
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.</p>
+      </div>
+
+      <!-- Section 10 -->
+      <div class="legal-section" id="section-10">
+        <h2>10. Your Consent</h2>
+        <p>By downloading and using the Application on behalf of yourself and/or your child, you (as a parent or guardian) are consenting to the processing of information as set forth in this Privacy Policy now and as amended by us.</p>
+      </div>
+
+      <!-- Section 11 -->
+      <div class="legal-section" id="section-11">
+        <h2>11. Contact Us</h2>
+        <p>If you have any questions regarding privacy while using the Application, or have questions about our practices, please contact the Service Provider via email or visit our Support page.</p>
+        <div class="contact-box">
+          <p>Reach us by email anytime — we typically respond within a few business days.</p>
+          <a href="mailto:sahadeep125@gmail.com" class="contact-email">
+            <svg viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+            sahadeep125@gmail.com
+          </a>
+        </div>
+      </div>
+
+    </article>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <a href="index.html" class="foot-logo">
+        <img src="icon.png" alt="">
+        ColorJoy Kids
+      </a>
+      <ul class="foot-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </div>
+    <div class="foot-div"></div>
+    <p class="foot-copy">© 2026 ColorJoy Kids. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
